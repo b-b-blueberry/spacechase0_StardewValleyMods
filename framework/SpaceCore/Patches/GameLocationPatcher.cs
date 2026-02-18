@@ -97,7 +97,7 @@ namespace SpaceCore.Patches
             bool isPatched = false;
             for (int i = 0; i < codes.Count; i++)
             {
-                if (!isPatched && CodeInstructionExtensions.Is(codes[i + 3], OpCodes.Ldstr, "Strings\\Locations:Sewer_DogStatueCancel"))
+                if (!isPatched && CodeInstructionExtensions.Is(codes[i + 3], OpCodes.Ldstr, "Strings/Locations:Sewer_DogStatueCancel"))
                 {
                     ret.Add(new CodeInstruction(OpCodes.Ldloc_S, SpaceCore.GetLocalIndexForMethod(original, "skill_responses").Single()).WithLabels(codes[i].labels));
                     ret.Add(new CodeInstruction(OpCodes.Call, PatchHelper.RequireMethod<Skills>(nameof(Skills.GetRespecCustomResponses))));
@@ -128,7 +128,7 @@ namespace SpaceCore.Patches
                 {
                     listLocal = codes[i].operand as LocalBuilder;
                 }
-                if (!isPatched && CodeInstructionExtensions.Is(codes[i + 3], OpCodes.Ldstr, "Strings\\Locations:Sewer_DogStatueCancel"))
+                if (!isPatched && CodeInstructionExtensions.Is(codes[i + 3], OpCodes.Ldstr, "Strings/Locations:Sewer_DogStatueCancel"))
                 {
                     ret.Add(new CodeInstruction(OpCodes.Ldloc_S, listLocal).WithLabels(codes[i].labels));
                     ret.Add(new CodeInstruction(OpCodes.Call, PatchHelper.RequireMethod<Skills>(nameof(Skills.GetRespecCustomResponses))));
@@ -155,7 +155,7 @@ namespace SpaceCore.Patches
 
                 if (Skills.NewLevels.Contains(new KeyValuePair<string, int>(skill.Id, 5)) || Skills.NewLevels.Contains(new KeyValuePair<string, int>(skill.Id, 10)))
                 {
-                    Game1.drawObjectDialogue(Game1.content.LoadString("Strings\\Locations:Sewer_DogStatueAlready"));
+                    Game1.drawObjectDialogue(Game1.content.LoadString("Strings/Locations:Sewer_DogStatueAlready"));
                     return;
                 }
 
@@ -168,7 +168,7 @@ namespace SpaceCore.Patches
                         skill.Professions[i].UndoImmediateProfessionPerk();
                     }
                 }
-                Game1.drawObjectDialogue(Game1.content.LoadString("Strings\\Locations:Sewer_DogStatueFinished"));
+                Game1.drawObjectDialogue(Game1.content.LoadString("Strings/Locations:Sewer_DogStatueFinished"));
                 int level = Skills.GetSkillLevel(Game1.player, skill.Id);
                 if (level >= 5)
                 {

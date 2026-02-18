@@ -577,7 +577,7 @@ namespace SpaceCore
                 Game1.stats.Increment("MasteryExp", Math.Max(1, amt / 2));
                 if (MasteryTrackerMenu.getCurrentMasteryLevel() > currentMasteryLevel)
                 {
-                    Game1.showGlobalMessage(Game1.content.LoadString("Strings\\1_6_Strings:Mastery_newlevel"));
+                    Game1.showGlobalMessage(Game1.content.LoadString("Strings/1_6_Strings:Mastery_newlevel"));
                     Game1.playSound("newArtifact");
                 }
             }

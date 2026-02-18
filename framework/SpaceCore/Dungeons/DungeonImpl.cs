@@ -165,10 +165,10 @@ namespace SpaceCore.Dungeons
 
                 Response[] options =
                 [
-                    new Response("Jump", Game1.content.LoadString("Strings\\Locations:Mines_ShaftJumpIn"), Keys.Y),
-                    new Response("Do", Game1.content.LoadString("Strings\\Locations:Mines_DoNothing"), Keys.Escape)
+                    new Response("Jump", Game1.content.LoadString("Strings/Locations:Mines_ShaftJumpIn"), Keys.Y),
+                    new Response("Do", Game1.content.LoadString("Strings/Locations:Mines_DoNothing"), Keys.Escape)
                 ];
-                loc.createQuestionDialogue(Game1.content.LoadString("Strings\\Locations:Mines_Shaft"), options, "Shaft");
+                loc.createQuestionDialogue(Game1.content.LoadString("Strings/Locations:Mines_Shaft"), options, "Shaft");
                 loc.afterQuestion = (who, response) =>
                 {
                     if (response != "Shaft_Jump")
@@ -190,7 +190,7 @@ namespace SpaceCore.Dungeons
                     Game1.player.health = Math.Max(1, Game1.player.health - levelsDown * 3);
                     Game1.globalFadeToBlack(() =>
                     {
-                        Game1.drawObjectDialogue(Game1.content.LoadString((levelsDown > 7) ? "Strings\\Locations:Mines_FallenFar" : "Strings\\Locations:Mines_Fallen", levelsDown));
+                        Game1.drawObjectDialogue(Game1.content.LoadString((levelsDown > 7) ? "Strings/Locations:Mines_FallenFar" : "Strings/Locations:Mines_Fallen", levelsDown));
                         Game1.messagePause = true;
                         string prefix = GetLevelNamePrefix(ext.spaceCoreDungeonId.Value);
                         Game1.warpFarmer($"{prefix}{ext.spaceCoreDungeonLevel.Value + levelsDown}", 0, 0, false);

@@ -61,7 +61,7 @@ namespace SpaceShared.UI
         *********/
         public Textbox()
         {
-            this.Tex = Game1.content.Load<Texture2D>("LooseSprites\\textBox");
+            this.Tex = Game1.content.Load<Texture2D>("LooseSprites/textBox");
             this.Font = Game1.smallFont;
         }
 

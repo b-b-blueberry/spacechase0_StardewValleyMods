@@ -66,13 +66,13 @@ namespace SpaceCore
                     {
                         return i switch
                         {
-                            -1 => Game1.content.LoadString("Strings\\StringsFromCSFiles:CraftingRecipe.cs.568"),
-                            -2 => Game1.content.LoadString("Strings\\StringsFromCSFiles:CraftingRecipe.cs.569"),
-                            -3 => Game1.content.LoadString("Strings\\StringsFromCSFiles:CraftingRecipe.cs.570"),
-                            -4 => Game1.content.LoadString("Strings\\StringsFromCSFiles:CraftingRecipe.cs.571"),
-                            -5 => Game1.content.LoadString("Strings\\StringsFromCSFiles:CraftingRecipe.cs.572"),
-                            -6 => Game1.content.LoadString("Strings\\StringsFromCSFiles:CraftingRecipe.cs.573"),
-                            -777 => Game1.content.LoadString("Strings\\StringsFromCSFiles:CraftingRecipe.cs.574"),
+                            -1 => Game1.content.LoadString("Strings/StringsFromCSFiles:CraftingRecipe.cs.568"),
+                            -2 => Game1.content.LoadString("Strings/StringsFromCSFiles:CraftingRecipe.cs.569"),
+                            -3 => Game1.content.LoadString("Strings/StringsFromCSFiles:CraftingRecipe.cs.570"),
+                            -4 => Game1.content.LoadString("Strings/StringsFromCSFiles:CraftingRecipe.cs.571"),
+                            -5 => Game1.content.LoadString("Strings/StringsFromCSFiles:CraftingRecipe.cs.572"),
+                            -6 => Game1.content.LoadString("Strings/StringsFromCSFiles:CraftingRecipe.cs.573"),
+                            -777 => Game1.content.LoadString("Strings/StringsFromCSFiles:CraftingRecipe.cs.574"),
                             _ => "???",
                         };
                     }

@@ -92,7 +92,7 @@ namespace SpaceCore.Interface
                     Game1.addMailForTomorrow("marnieAutoGrabber", false, false);
             }
             */
-            this.title = Game1.content.LoadString("Strings\\UI:LevelUp_Title", this.currentLevel, Skills.SkillsByName[this.currentSkill].GetName());
+            this.title = Game1.content.LoadString("Strings/UI:LevelUp_Title", this.currentLevel, Skills.SkillsByName[this.currentSkill].GetName());
             this.extraInfoForLevel = this.getExtraInfoForLevel(this.currentSkill, this.currentLevel);
             /*
             switch (this.currentSkill)
@@ -287,30 +287,30 @@ namespace SpaceCore.Interface
             switch (whichSkill)
             {
                 case 0:
-                    stringList.Add(Game1.content.LoadString("Strings\\UI:LevelUp_ExtraInfo_Farming1"));
-                    stringList.Add(Game1.content.LoadString("Strings\\UI:LevelUp_ExtraInfo_Farming2"));
+                    stringList.Add(Game1.content.LoadString("Strings/UI:LevelUp_ExtraInfo_Farming1"));
+                    stringList.Add(Game1.content.LoadString("Strings/UI:LevelUp_ExtraInfo_Farming2"));
                     break;
                 case 1:
-                    stringList.Add(Game1.content.LoadString("Strings\\UI:LevelUp_ExtraInfo_Fishing"));
+                    stringList.Add(Game1.content.LoadString("Strings/UI:LevelUp_ExtraInfo_Fishing"));
                     break;
                 case 2:
-                    stringList.Add(Game1.content.LoadString("Strings\\UI:LevelUp_ExtraInfo_Foraging1"));
+                    stringList.Add(Game1.content.LoadString("Strings/UI:LevelUp_ExtraInfo_Foraging1"));
                     if (whichLevel == 1)
-                        stringList.Add(Game1.content.LoadString("Strings\\UI:LevelUp_ExtraInfo_Foraging2"));
+                        stringList.Add(Game1.content.LoadString("Strings/UI:LevelUp_ExtraInfo_Foraging2"));
                     if (whichLevel == 4 || whichLevel == 8)
                     {
-                        stringList.Add(Game1.content.LoadString("Strings\\UI:LevelUp_ExtraInfo_Foraging3"));
+                        stringList.Add(Game1.content.LoadString("Strings/UI:LevelUp_ExtraInfo_Foraging3"));
                         break;
                     }
                     break;
                 case 3:
-                    stringList.Add(Game1.content.LoadString("Strings\\UI:LevelUp_ExtraInfo_Mining"));
+                    stringList.Add(Game1.content.LoadString("Strings/UI:LevelUp_ExtraInfo_Mining"));
                     break;
                 case 4:
-                    stringList.Add(Game1.content.LoadString("Strings\\UI:LevelUp_ExtraInfo_Combat"));
+                    stringList.Add(Game1.content.LoadString("Strings/UI:LevelUp_ExtraInfo_Combat"));
                     break;
                 case 5:
-                    stringList.Add(Game1.content.LoadString("Strings\\UI:LevelUp_ExtraInfo_Luck"));
+                    stringList.Add(Game1.content.LoadString("Strings/UI:LevelUp_ExtraInfo_Luck"));
                     break;
             }
             return stringList;
@@ -384,8 +384,8 @@ namespace SpaceCore.Interface
                 }
             }
             /*
-            descriptions.Add(Game1.content.LoadString("Strings\\UI:LevelUp_ProfessionName_" + professionName));
-            descriptions.AddRange((IEnumerable<string>)Game1.content.LoadString("Strings\\UI:LevelUp_ProfessionDescription_" + professionName).Split('\n'));
+            descriptions.Add(Game1.content.LoadString("Strings/UI:LevelUp_ProfessionName_" + professionName));
+            descriptions.AddRange((IEnumerable<string>)Game1.content.LoadString("Strings/UI:LevelUp_ProfessionDescription_" + professionName).Split('\n'));
             */
         }
 
@@ -483,7 +483,7 @@ namespace SpaceCore.Interface
         public static string getProfessionTitleFromNumber(int whichProfession)
         {
             return SkillLevelUpMenu.getProfessionName(whichProfession);
-            //return Game1.content.LoadString("Strings\\UI:LevelUp_ProfessionName_" + LevelUpMenu.getProfessionName(whichProfession));
+            //return Game1.content.LoadString("Strings/UI:LevelUp_ProfessionName_" + LevelUpMenu.getProfessionName(whichProfession));
         }
 
         public override void receiveRightClick(int x, int y, bool playSound = true)
@@ -604,7 +604,7 @@ namespace SpaceCore.Interface
                     if (position.Y < (double)(this.yPositionOnScreen - 64 - 8))
                         position.X = Game1.random.Next(this.xPositionOnScreen + this.width / 2 - 116, this.xPositionOnScreen + this.width / 2 + 116);
                     position.X = (float)(position.X / 20.0 * 4.0 * 5.0);
-                    this.littleStars.Add(new TemporaryAnimatedSprite("LooseSprites\\Cursors", new Rectangle(364, 79, 5, 5), 80f, 7, 1, position, false, false, 1f, 0.0f, Color.White, 4f, 0.0f, 0.0f, 0.0f)
+                    this.littleStars.Add(new TemporaryAnimatedSprite("LooseSprites/Cursors", new Rectangle(364, 79, 5, 5), 80f, 7, 1, position, false, false, 1f, 0.0f, Color.White, 4f, 0.0f, 0.0f, 0.0f)
                     {
                         local = true
                     });
@@ -671,7 +671,7 @@ namespace SpaceCore.Interface
                         this.currentLevel = Game1.player.newLevels.First<Point>().Y;
                         this.currentSkill = Game1.player.newLevels.First<Point>().X;
                         */
-                        this.title = Game1.content.LoadString("Strings\\UI:LevelUp_Title", this.currentLevel, Skills.SkillsByName[this.currentSkill].GetName());
+                        this.title = Game1.content.LoadString("Strings/UI:LevelUp_Title", this.currentLevel, Skills.SkillsByName[this.currentSkill].GetName());
                         this.extraInfoForLevel = this.getExtraInfoForLevel(this.currentSkill, this.currentLevel);
                         /*switch (this.currentSkill)
                         {
@@ -853,7 +853,7 @@ namespace SpaceCore.Interface
                     b.DrawString(Game1.dialogueFont, this.title, new Vector2(this.xPositionOnScreen + this.width / 2 - Game1.dialogueFont.MeasureString(this.title).X / 2f, this.yPositionOnScreen + IClickableMenu.spaceToClearTopBorder + 16), Game1.textColor);
                     if (Skills.SkillsByName[this.currentSkill].Icon != null)
                         Utility.drawWithShadow(b, Skills.SkillsByName[this.currentSkill].Icon, new Vector2(this.xPositionOnScreen + this.width - IClickableMenu.spaceToClearSideBorder - IClickableMenu.borderWidth - 64, this.yPositionOnScreen + IClickableMenu.spaceToClearTopBorder + 16), Skills.SkillsByName[this.currentSkill].Icon.Bounds, Color.White, 0.0f, Vector2.Zero, 4f, false, 0.88f);
-                    string text = Game1.content.LoadString("Strings\\UI:LevelUp_ChooseProfession");
+                    string text = Game1.content.LoadString("Strings/UI:LevelUp_ChooseProfession");
                     b.DrawString(Game1.smallFont, text, new Vector2(this.xPositionOnScreen + this.width / 2 - Game1.smallFont.MeasureString(text).X / 2f, this.yPositionOnScreen + 64 + IClickableMenu.spaceToClearTopBorder), Game1.textColor);
                     b.DrawString(Game1.dialogueFont, this.leftProfessionDescription[0], new Vector2(this.xPositionOnScreen + IClickableMenu.spaceToClearSideBorder + 32, this.yPositionOnScreen + IClickableMenu.spaceToClearTopBorder + 160), this.leftProfessionColor);
                     if (this.profPair.First.Icon != null)
@@ -884,8 +884,8 @@ namespace SpaceCore.Interface
                     }
                     foreach (CraftingRecipe newCraftingRecipe in this.newCraftingRecipes)
                     {
-                        string str = Game1.content.LoadString("Strings\\UI:LearnedRecipe_" + (newCraftingRecipe.isCookingRecipe ? "cooking" : "crafting"));
-                        string text = Game1.content.LoadString("Strings\\UI:LevelUp_NewRecipe", str, newCraftingRecipe.DisplayName);
+                        string str = Game1.content.LoadString("Strings/UI:LearnedRecipe_" + (newCraftingRecipe.isCookingRecipe ? "cooking" : "crafting"));
+                        string text = Game1.content.LoadString("Strings/UI:LevelUp_NewRecipe", str, newCraftingRecipe.DisplayName);
                         b.DrawString(Game1.smallFont, text, new Vector2((float)(this.xPositionOnScreen + this.width / 2 - Game1.smallFont.MeasureString(text).X / 2.0 - 64.0), num + (newCraftingRecipe.bigCraftable ? 38 : 12)), Game1.textColor);
                         newCraftingRecipe.drawMenuView(b, (int)(this.xPositionOnScreen + this.width / 2 + Game1.smallFont.MeasureString(text).X / 2.0 - 48.0), num - 16);
                         num += (newCraftingRecipe.bigCraftable ? 128 : 64) + 8;

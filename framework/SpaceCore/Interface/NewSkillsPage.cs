@@ -236,31 +236,31 @@ namespace SpaceCore.Interface
                     case 0:
                         if (Game1.player.FarmingLevel > 0)
                         {
-                            hoverText = Game1.content.LoadString("Strings\\StringsFromCSFiles:SkillsPage.cs.11592", Game1.player.FarmingLevel) + Environment.NewLine + Game1.content.LoadString("Strings\\StringsFromCSFiles:SkillsPage.cs.11594", Game1.player.FarmingLevel);
+                            hoverText = Game1.content.LoadString("Strings/StringsFromCSFiles:SkillsPage.cs.11592", Game1.player.FarmingLevel) + Environment.NewLine + Game1.content.LoadString("Strings/StringsFromCSFiles:SkillsPage.cs.11594", Game1.player.FarmingLevel);
                         }
                         break;
                     case 1:
                         if (Game1.player.FishingLevel > 0)
                         {
-                            hoverText = Game1.content.LoadString("Strings\\StringsFromCSFiles:SkillsPage.cs.11598", Game1.player.FishingLevel);
+                            hoverText = Game1.content.LoadString("Strings/StringsFromCSFiles:SkillsPage.cs.11598", Game1.player.FishingLevel);
                         }
                         break;
                     case 2:
                         if (Game1.player.ForagingLevel > 0)
                         {
-                            hoverText = Game1.content.LoadString("Strings\\StringsFromCSFiles:SkillsPage.cs.11596", Game1.player.ForagingLevel);
+                            hoverText = Game1.content.LoadString("Strings/StringsFromCSFiles:SkillsPage.cs.11596", Game1.player.ForagingLevel);
                         }
                         break;
                     case 3:
                         if (Game1.player.MiningLevel > 0)
                         {
-                            hoverText = Game1.content.LoadString("Strings\\StringsFromCSFiles:SkillsPage.cs.11600", Game1.player.MiningLevel);
+                            hoverText = Game1.content.LoadString("Strings/StringsFromCSFiles:SkillsPage.cs.11600", Game1.player.MiningLevel);
                         }
                         break;
                     case 4:
                         if (Game1.player.CombatLevel > 0)
                         {
-                            hoverText = Game1.content.LoadString("Strings\\StringsFromCSFiles:SkillsPage.cs.11602", Game1.player.CombatLevel * 5);
+                            hoverText = Game1.content.LoadString("Strings/StringsFromCSFiles:SkillsPage.cs.11602", Game1.player.CombatLevel * 5);
                         }
                         break;
                 }
@@ -628,7 +628,7 @@ namespace SpaceCore.Interface
                         case 0:
                             drawRed = Game1.player.FarmingLevel > levelIndex;
                             if (levelIndex == 0)
-                                skillTitle = Game1.content.LoadString("Strings\\StringsFromCSFiles:SkillsPage.cs.11604");
+                                skillTitle = Game1.content.LoadString("Strings/StringsFromCSFiles:SkillsPage.cs.11604");
                             skillLevel = Game1.player.FarmingLevel;
                             addedSkill = Game1.player.buffs.FarmingLevel > 0;
                             iconSource = new Rectangle(10, 428, 10, 10);
@@ -636,7 +636,7 @@ namespace SpaceCore.Interface
                         case 1:
                             drawRed = Game1.player.MiningLevel > levelIndex;
                             if (levelIndex == 0)
-                                skillTitle = Game1.content.LoadString("Strings\\StringsFromCSFiles:SkillsPage.cs.11605");
+                                skillTitle = Game1.content.LoadString("Strings/StringsFromCSFiles:SkillsPage.cs.11605");
                             skillLevel = Game1.player.MiningLevel;
                             addedSkill = Game1.player.buffs.MiningLevel > 0;
                             iconSource = new Rectangle(30, 428, 10, 10);
@@ -644,7 +644,7 @@ namespace SpaceCore.Interface
                         case 2:
                             drawRed = Game1.player.ForagingLevel > levelIndex;
                             if (levelIndex == 0)
-                                skillTitle = Game1.content.LoadString("Strings\\StringsFromCSFiles:SkillsPage.cs.11606");
+                                skillTitle = Game1.content.LoadString("Strings/StringsFromCSFiles:SkillsPage.cs.11606");
                             skillLevel = Game1.player.ForagingLevel;
                             addedSkill = Game1.player.buffs.ForagingLevel > 0;
                             iconSource = new Rectangle(60, 428, 10, 10);
@@ -652,7 +652,7 @@ namespace SpaceCore.Interface
                         case 3:
                             drawRed = Game1.player.FishingLevel > levelIndex;
                             if (levelIndex == 0)
-                                skillTitle = Game1.content.LoadString("Strings\\StringsFromCSFiles:SkillsPage.cs.11607");
+                                skillTitle = Game1.content.LoadString("Strings/StringsFromCSFiles:SkillsPage.cs.11607");
                             skillLevel = Game1.player.FishingLevel;
                             addedSkill = Game1.player.buffs.FishingLevel > 0;
                             iconSource = new Rectangle(20, 428, 10, 10);
@@ -660,7 +660,7 @@ namespace SpaceCore.Interface
                         case 4:
                             drawRed = Game1.player.CombatLevel > levelIndex;
                             if (levelIndex == 0)
-                                skillTitle = Game1.content.LoadString("Strings\\StringsFromCSFiles:SkillsPage.cs.11608");
+                                skillTitle = Game1.content.LoadString("Strings/StringsFromCSFiles:SkillsPage.cs.11608");
                             skillLevel = Game1.player.CombatLevel;
                             addedSkill = Game1.player.buffs.CombatLevel > 0;
                             iconSource = new Rectangle(120, 428, 10, 10);
@@ -668,7 +668,7 @@ namespace SpaceCore.Interface
                         case 5:
                             drawRed = Game1.player.LuckLevel > levelIndex;
                             if (levelIndex == 0)
-                                skillTitle = Game1.content.LoadString("Strings\\StringsFromCSFiles:SkillsPage.cs.11609");
+                                skillTitle = Game1.content.LoadString("Strings/StringsFromCSFiles:SkillsPage.cs.11609");
                             skillLevel = Game1.player.LuckLevel;
                             addedSkill = Game1.player.buffs.LuckLevel > 0;
                             iconSource = new Rectangle(50, 428, 10, 10);
@@ -917,14 +917,14 @@ namespace SpaceCore.Interface
 		    x += 124;
 		    //b.Draw(Game1.staminaRect, new Rectangle(x, y - 16, 4, (int)((float)base.height / 3f) - 32 - 4), new Color(214, 143, 84));
 		    int xHouseOffset = 0;
-		    if (Game1.smallFont.MeasureString(Game1.content.LoadString("Strings\\UI:Inventory_PortraitHover_Level", (int)Game1.player.houseUpgradeLevel.Value + 1)).X > 120f)
+		    if (Game1.smallFont.MeasureString(Game1.content.LoadString("Strings/UI:Inventory_PortraitHover_Level", (int)Game1.player.houseUpgradeLevel.Value + 1)).X > 120f)
 		    {
 			    xHouseOffset -= 20;
 		    }
 		    y += 108;
 		    x += 28;
 		    b.Draw(Game1.mouseCursors, new Vector2(x + xHouseOffset + 20, y - 4), new Rectangle(653, 880, 10, 10), Color.White, 0f, Vector2.Zero, 4f, SpriteEffects.None, 0.7f);
-		    Utility.drawTextWithShadow(b, Game1.content.LoadString("Strings\\UI:Inventory_PortraitHover_Level", (int)Game1.player.houseUpgradeLevel.Value + 1), Game1.smallFont, new Vector2(x + xHouseOffset + 72, y), Game1.textColor);
+		    Utility.drawTextWithShadow(b, Game1.content.LoadString("Strings/UI:Inventory_PortraitHover_Level", (int)Game1.player.houseUpgradeLevel.Value + 1), Game1.smallFont, new Vector2(x + xHouseOffset + 72, y), Game1.textColor);
 		    if ((int)Game1.player.houseUpgradeLevel.Value >= 3)
 		    {
 			    int interval = 709;
@@ -964,7 +964,7 @@ namespace SpaceCore.Interface
 		    if (Game1.stats.Get("MasteryExp") != 0)
 		    {
 			    int masteryLevel = MasteryTrackerMenu.getCurrentMasteryLevel();
-			    string masteryText = Game1.content.LoadString("Strings\\1_6_Strings:Mastery");
+			    string masteryText = Game1.content.LoadString("Strings/1_6_Strings:Mastery");
 			    masteryText = masteryText.TrimEnd(':');
 			    float masteryStringWidth = Game1.smallFont.MeasureString(masteryText).X;
 			    xOffset = (int)masteryStringWidth - 64;
@@ -1020,7 +1020,7 @@ namespace SpaceCore.Interface
 			    Texture2D character_texture;
 			    try
 			    {
-				    character_texture = Game1.content.Load<Texture2D>("Characters\\" + k.Name + "_Winter");
+				    character_texture = Game1.content.Load<Texture2D>("Characters/" + k.Name + "_Winter");
 			    }
 			    catch
 			    {

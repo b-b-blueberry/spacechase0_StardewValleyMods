@@ -65,7 +65,7 @@ namespace SpaceCore
                     }
                     d ??= npc.TryGetDialogue("HitBySlingshot");
 
-                    npc.CurrentDialogue.Push(d ?? (Game1.random.NextBool() ? new Dialogue(npc, "Strings\\StringsFromCSFiles:NPC.cs.4293", isGendered: true) : new Dialogue(npc, "Strings\\StringsFromCSFiles:NPC.cs.4294")));
+                    npc.CurrentDialogue.Push(d ?? (Game1.random.NextBool() ? new Dialogue(npc, "Strings/StringsFromCSFiles:NPC.cs.4293", isGendered: true) : new Dialogue(npc, "Strings\\StringsFromCSFiles:NPC.cs.4294")));
                 }
                 if (npc.Sprite.Texture != null)
                 {

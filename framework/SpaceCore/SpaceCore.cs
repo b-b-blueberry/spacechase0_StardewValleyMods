@@ -498,7 +498,7 @@ namespace SpaceCore
             }
             else
             {
-                string assetName = "Data\\Events\\" + Game1.currentLocation.Name;
+                string assetName = "Data/Events/" + Game1.currentLocation.Name;
                 if (!Game1.content.DoesAssetExist<Dictionary<string, string>>(assetName))
                 {
                     context.LogErrorAndSkip("can't load new event from asset '" + assetName + "' because it doesn't exist");
