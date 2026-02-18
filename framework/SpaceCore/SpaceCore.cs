@@ -1075,7 +1075,7 @@ namespace SpaceCore
             GuidebookFont.Fonts.Add("default", Game1.smallFont);
             GuidebookFont.Fonts.Add("tiny", Game1.tinyFont);
             GuidebookFont.Fonts.Add("dialogue", Game1.dialogueFont);
-            LocalizedContentManager.OnLanguageChange += code =>
+            Game1.content.OnGlobalLanguageChanged += code =>
             {
                 GuidebookFont.Fonts["default"] = Game1.smallFont;
                 GuidebookFont.Fonts["tiny"] = Game1.tinyFont;
