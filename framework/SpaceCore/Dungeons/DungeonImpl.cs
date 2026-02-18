@@ -164,8 +164,8 @@ namespace SpaceCore.Dungeons
 
                 Response[] options =
                 [
-                    new Response("Jump", Game1.content.LoadString("Strings\\Locations:Mines_ShaftJumpIn")).SetHotKey(Keys.Y),
-                    new Response("Do", Game1.content.LoadString("Strings\\Locations:Mines_DoNothing")).SetHotKey(Keys.Escape)
+                    new Response("Jump", Game1.content.LoadString("Strings\\Locations:Mines_ShaftJumpIn"), Keys.Y),
+                    new Response("Do", Game1.content.LoadString("Strings\\Locations:Mines_DoNothing"), Keys.Escape)
                 ];
                 loc.createQuestionDialogue(Game1.content.LoadString("Strings\\Locations:Mines_Shaft"), options, "Shaft");
                 loc.afterQuestion = (who, response) =>

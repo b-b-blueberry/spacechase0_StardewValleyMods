@@ -707,8 +707,7 @@ namespace SpaceCore
                 {
                     responses.Add(new(entry.Key, entry.Key));
                 }
-                Response cancel = new("Cancel", I18n.Interaction_Cancel());
-                cancel.SetHotKey(Microsoft.Xna.Framework.Input.Keys.Escape);
+                Response cancel = new("Cancel", I18n.Interaction_Cancel(), Microsoft.Xna.Framework.Input.Keys.Escape);
                 responses.Add(cancel);
 
                 Game1.currentLocation.afterQuestion = (farmer, answer) =>
